@@ -1,0 +1,1765 @@
+[
+  {
+    "id": 1,
+    "gen": "g1",
+    "lpsNumber": "#1",
+    "image": "https://1.bp.blogspot.com/-PfY4M30HRAc/WMWkeby076I/AAAAAAAAuWA/6iNNngeMbqU2h_q_n9UIpC5UTc22n2LcgCLcB/s1600/1-Chihuahua-LPS-1.jpg",
+    "officialName": "Edisglauson",
+    "personality": "Provavemente um vampiro",
+    "fav": false
+  },
+  {
+    "id": 2,
+    "gen": "g1",
+    "lpsNumber": "#13",
+    "image": "https://3.bp.blogspot.com/-MZuDf6r21CM/WMWkiucO7CI/AAAAAAAAuYA/JF91c6wouKEHbP5NIKIAdeGqreG0A2fPwCLcB/s135/13-Chick-LPS-1.jpg",
+    "officialName": "Enzo",
+    "personality": "Criança ingênua",
+    "fav": false
+  },
+  {
+    "id": 3,
+    "gen": "g1",
+    "lpsNumber": "#21",
+    "image": "https://2.bp.blogspot.com/-RQ5ES7cA8uc/WMWktTtJWRI/AAAAAAAAudo/ZPDuaeLfiMAW-bZQ_FYmfutaHiQWccCsQCLcB/s135/21-Retriever-LPS-1.jpg",
+    "officialName": "Oliver",
+    "personality": "Nerd fofinho e educado",
+    "fav": true
+  },
+  {
+    "id": 4,
+    "gen": "g1",
+    "lpsNumber": "#33",
+    "image": "https://2.bp.blogspot.com/-nWPh1uou6Ew/WMWk59C_CKI/AAAAAAAAukE/1Tk3TNf63r8rMyF4A-tN6NQNpc0kyr_QQCLcB/s135/33-Ferret-LPS-1.jpg",
+    "officialName": "Augusto",
+    "personality": "Professor de história",
+    "fav": false
+  },
+  {
+    "id": 5,
+    "gen": "g1",
+    "lpsNumber": "#41",
+    "image": "https://2.bp.blogspot.com/-eYPIknhgAiI/WMWlCEe204I/AAAAAAAAuog/RzZD_0IlCMsOz5K7YSty7MBPdg_mbZdDACLcB/s1600/41-Mouse-LPS-1.jpg",
+    "officialName": "Cecília",
+    "personality": "Criança carinhosa e amável",
+    "fav": false
+  },
+  {
+    "id": 6,
+    "gen": "g1",
+    "lpsNumber": "#56",
+    "image": "https://4.bp.blogspot.com/-3M_FJBItNt8/WMWkqfgzq4I/AAAAAAAAucE/FpUUFArIV-IdUG9vJ63e6-5aVSAqaZGtgCLcB/s135/189-Monkey-LPS-1.jpg",
+    "officialName": "Maya",
+    "personality": "Tímida mas carinhosa. Esconde o rosto quando fica envergonhada.",
+    "fav": true
+  },
+  {
+    "id": 7,
+    "gen": "g1",
+    "lpsNumber": "#57",
+    "image": "https://3.bp.blogspot.com/-la5FKQwLAyo/WMWlGJCP8_I/AAAAAAAAuqk/xdHbYU4Bi04kHtmP3EE0FCK5krHkSsrTwCLcB/s135/57-Monkey-LPS-1.jpg",
+    "officialName": "Austin",
+    "personality": "Irmão protetor de Maya",
+    "fav": true
+  },
+  {
+    "id": 8,
+    "gen": "g1",
+    "lpsNumber": "#58",
+    "image": "https://4.bp.blogspot.com/-9aRHpKbcfLM/WMWlGBdvrvI/AAAAAAAAuqs/R8Xp6I8sdjYJsierzuIQg7ic-NddidpTQCLcB/s135/58-Collie-LPS-1.jpg",
+    "officialName": "Ethan",
+    "personality": "Aspirante a jogador de futebol",
+    "fav": false
+  },
+  {
+    "id": 9,
+    "gen": "g1",
+    "lpsNumber": "#77",
+    "image": "https://4.bp.blogspot.com/-Uzu2who-Zpo/WMWlIuoURVI/AAAAAAAAusE/ehEm8dWJk_8p0Sr_7rSI0fIOnQMfrzqHQCLcB/s135/77-Beagle-LPS-1.jpg",
+    "officialName": "Sabrina",
+    "personality": "Nerd amiga de Oliver",
+    "fav": false
+  },
+  {
+    "id": 10,
+    "gen": "g1",
+    "lpsNumber": "#91",
+    "image": "https://4.bp.blogspot.com/-_xuLW_2YWOA/WMWlLbAFpzI/AAAAAAAAutI/NvaVRMDXZPck8P6dyM37fTq98ci7MYQ6QCLcB/s135/91-Spaniel-LPS-1.jpg",
+    "officialName": "Stefani",
+    "personality": "Patricinha burra e besta",
+    "fav": false
+  },
+  {
+    "id": 11,
+    "gen": "g1",
+    "lpsNumber": "#110",
+    "image": "https://3.bp.blogspot.com/-dgkBwOYWsKs/WMWkfw4UmnI/AAAAAAAAuWw/513x9Yy7CcsRYHjz_R9_3K8w2CRgi6NqQCLcB/s135/110-Kitten-LPS-1.jpg",
+    "officialName": "Ryan",
+    "personality": "Fanboy de The Boys",
+    "fav": false
+  },
+  {
+    "id": 12,
+    "gen": "g1",
+    "lpsNumber": "#121",
+    "image": "https://1.bp.blogspot.com/--cS-pFKngLE/WMWkhtpBpwI/AAAAAAAAuXg/w5BwY-WK74crrXntfvo6SLd1_bas4ZpDQCLcB/s135/121-Rabbit-LPS-1.jpg",
+    "officialName": "Luanária",
+    "personality": "Clt amargurada",
+    "fav": false
+  },
+  {
+    "id": 13,
+    "gen": "g1",
+    "lpsNumber": "#124",
+    "image": "https://3.bp.blogspot.com/-A80kaBXpTLQ/WMWkiKo5NNI/AAAAAAAAuXs/0G6f_O8aoO8KA4owDWPmX-Dke8mtnHdcQCLcB/s135/124-Horse-LPS-1.jpg",
+    "officialName": "Elisa",
+    "personality": "Mamãe da Kirari",
+    "fav": false
+  },
+  {
+    "id": 14,
+    "gen": "g1",
+    "lpsNumber": "#128",
+    "image": "https://3.bp.blogspot.com/-H_b0NQoZbmk/WMWkiSKmj2I/AAAAAAAAuX4/m8Ihg9v0SU8WvC70D19h_aqZzAwsbuhKACLcB/s135/128-Snail-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 15,
+    "gen": "g1",
+    "lpsNumber": "#136",
+    "image": "https://4.bp.blogspot.com/-daVktEMdknE/WMWkjvTnmII/AAAAAAAAuYg/4c771u5Pu24pf83dhmuoPiUzWb8BdJSQwCLcB/s135/136-Spider-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 16,
+    "gen": "g1",
+    "lpsNumber": "#186",
+    "image": "https://1.bp.blogspot.com/-gpg5gXTsVoU/WMWlA7gpqlI/AAAAAAAAun0/IxBprvn05cY27tRkv0XkKDfw9nG-9G_1ACLcB/s135/396-Lamb-LPS-1.jpg",
+    "officialName": "Julieta",
+    "personality": "Coquette",
+    "fav": false
+  },
+  {
+    "id": 17,
+    "gen": "g1",
+    "lpsNumber": "#189",
+    "image": "https://1.bp.blogspot.com/-Tu7zPdAENfo/WMWlF0osASI/AAAAAAAAuqg/bEDDeCXDn9wgcrREUtVcEYqqlpEsSnHOACLcB/s135/56-Monkey-LPS-1.jpg",
+    "officialName": "Lumina",
+    "personality": "Uma macaca vaidosa",
+    "fav": false
+  },
+  {
+    "id": 18,
+    "gen": "g1",
+    "lpsNumber": "#221",
+    "image": "https://2.bp.blogspot.com/-006Y033BIeQ/WMWkvDRdk_I/AAAAAAAAuec/XlkAv3BuA7QpwUsXG-rLIHEe9j-G_URlgCLcB/s135/221-Ladybug-LPS-1.jpg",
+    "officialName": "Joana",
+    "personality": "Sem personalidade definida",
+    "fav": true
+  },
+  {
+    "id": 19,
+    "gen": "g1",
+    "lpsNumber": "#224",
+    "image": "https://2.bp.blogspot.com/-lC2rdWEVbX0/WMWkvv5QpsI/AAAAAAAAueo/tD4FD5CAKBMaxg4-WCLTBKlFx9wRshJkQCLcB/s135/224-Cat-LPS-1.jpg",
+    "officialName": "Trinity",
+    "personality": "Esquisitona psicopata",
+    "fav": false
+  },
+  {
+    "id": 20,
+    "gen": "g1",
+    "lpsNumber": "#305",
+    "image": "https://1.bp.blogspot.com/-_MzR7eU1Gsw/WMWk3a5UOKI/AAAAAAAAuis/sc9-7j0lxncX0fPmXsCX46Aou-TEHnyVgCLcB/s135/305-Pig-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 21,
+    "gen": "g1",
+    "lpsNumber": "#306",
+    "image": "https://3.bp.blogspot.com/-W1oV6WqvZoo/WMWk3Y2uCHI/AAAAAAAAuiw/6KyLpdipMoUJaepQtfGhj2wAvfFi8gI3wCLcB/s135/306-Skunk-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 22,
+    "gen": "g1",
+    "lpsNumber": "#312",
+    "image": "https://1.bp.blogspot.com/-bNmhj53dVbk/WMZjFnns3TI/AAAAAAAAuws/ApeLfSvdjyAjfSwqwyGPKRPO9CcIShu6gCLcB/s135/312-Basset-Hound-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 23,
+    "gen": "g1",
+    "lpsNumber": "#329",
+    "image": "https://2.bp.blogspot.com/-ZFoGMONPD7Y/WMWk5o8JlOI/AAAAAAAAukA/yoyObTE9jbsr0rZOO2PD8fDoMrauQeA3QCLcB/s135/329-Spider-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 24,
+    "gen": "g1",
+    "lpsNumber": "#339",
+    "image": "https://3.bp.blogspot.com/-w_THp8iHvjs/WMWk7SxXuKI/AAAAAAAAuks/Hcz8-0rW73IdH6MUsMNM3673zpfWUlwMACLcB/s135/339-Cat-Shorthair-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 25,
+    "gen": "g1",
+    "lpsNumber": "#345",
+    "image": "https://1.bp.blogspot.com/-FPNhx7ozoMA/WMWk8PQcwnI/AAAAAAAAulI/cwYNrovy4rQj22AA92SRBJ4S_fOX-IyZQCLcB/s135/345-Cat-Longhair-LPS-1.jpg",
+    "officialName": "Willow",
+    "personality": "Irmã mas velha",
+    "fav": false
+  },
+  {
+    "id": 26,
+    "gen": "g1",
+    "lpsNumber": "#406",
+    "image": "https://1.bp.blogspot.com/-WnYES67XSNw/WMZjHagJWuI/AAAAAAAAuxw/9YfbIphDyrs3sUEN0jCOm5cMuzwbEjPPgCLcB/s135/406-Horse-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 27,
+    "gen": "g1",
+    "lpsNumber": "#411",
+    "image": "https://2.bp.blogspot.com/-S0EIpF6u0zk/WMWlCEYxFoI/AAAAAAAAuok/VsWlhP3i8fYl9CXeBpDhC7eakJ6wviVqQCLcB/s135/411-Spider-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 28,
+    "gen": "g1",
+    "lpsNumber": "#426",
+    "image": "https://2.bp.blogspot.com/-XQzKfdszMWk/WMZizNkNW1I/AAAAAAAAuwc/8WsbwAIDAXAb12LnsI-TamBB_L-5MVY2QCLcB/s135/426-Spider-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 29,
+    "gen": "g1",
+    "lpsNumber": "#430",
+    "image": "https://2.bp.blogspot.com/-uytI591cv-I/WMWlC7bHR_I/AAAAAAAAuo4/L_3FIwnSQRYT25wG5dDNNsJxXn_hhN8tQCLcB/s135/430-Spider-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 30,
+    "gen": "g2",
+    "lpsNumber": "#474",
+    "image": "https://4.bp.blogspot.com/-UbCv2vqhmrE/WWD8M3-4_mI/AAAAAAAA6Ok/RkDwsYNDUUI5zUwSDyi6O8Ei3LZA2ixEgCLcBGAs/s1600/474-Frog-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 31,
+    "gen": "g2",
+    "lpsNumber": "#476",
+    "image": "https://2.bp.blogspot.com/-oPhGu7Q_NM4/WWD8NOakQdI/AAAAAAAA6Ow/Pd3T2dj96hIjftW4--pesorUa3sRyYWtQCLcBGAs/s135/476-Cow-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 32,
+    "gen": "g2",
+    "lpsNumber": "#477",
+    "image": "https://4.bp.blogspot.com/-S8-5FJUnJ2s/WWD8NSdBiYI/AAAAAAAA6O0/4Yrkt5vf6UYdklOQSsFs2UmiohfX_uyBwCLcBGAs/s135/477-Lamb-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 33,
+    "gen": "g2",
+    "lpsNumber": "#502",
+    "image": "https://1.bp.blogspot.com/-pVowGO0fobw/WWD8Qum_y-I/AAAAAAAA6QY/Q3ivU4_jhBcaQabM7zfDMdtZbsOLhYsvwCLcBGAs/s135/502-Basset-Hound-LPS-1.jpg",
+    "officialName": "Valentina",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 34,
+    "gen": "g2",
+    "lpsNumber": "#515",
+    "image": "https://3.bp.blogspot.com/-23SvmrZF90k/WWD8SQn1cwI/AAAAAAAA6RU/L7x_wqAX3ugQXeeETWyO1AF77dc_EAQ3gCLcBGAs/s135/515-Angora-Rabbit-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 35,
+    "gen": "g2",
+    "lpsNumber": "#520",
+    "image": "https://3.bp.blogspot.com/-apFUXZuH0T0/WWD8TkjQuDI/AAAAAAAA6R4/USVHQvY69Z8iYGjgsUerwLBAfO3CukUKgCLcBGAs/s135/520-Ferret-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 36,
+    "gen": "g2",
+    "lpsNumber": "#526",
+    "image": "https://4.bp.blogspot.com/-MJaXhVWcDlk/WWD8UvcGKqI/AAAAAAAA6So/ovD4-pVhlcYiTFCtfLREI4M_WxnOpSAvgCLcBGAs/s135/526-Giraffe-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 37,
+    "gen": "g2",
+    "lpsNumber": "#541",
+    "image": "https://3.bp.blogspot.com/-GZidFAya3v8/WWD8YzcZ-sI/AAAAAAAA6UE/hZd3UFM7y2wjeHGzY6mHwPuXFXF2HIEOgCLcBGAs/s135/541-Seal-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 38,
+    "gen": "g2",
+    "lpsNumber": "#549",
+    "image": "https://1.bp.blogspot.com/-eciLpq1Z3z8/WWD8a-ZKhJI/AAAAAAAA6VI/cetOJp81e0oR3tjVuViec0OOqpKb8psPQCLcBGAs/s135/549-Lamb-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 39,
+    "gen": "g2",
+    "lpsNumber": "#557",
+    "image": "https://3.bp.blogspot.com/-35TAYskXmak/WWD8cuCdSgI/AAAAAAAA6WI/7QL97CaD_Osz-94p-A9vp_kRWX4_caSFwCLcBGAs/s135/557-Rabbit-LPS-1.jpg",
+    "officialName": "Lili",
+    "personality": "conhecida como \"cupido\"",
+    "fav": false
+  },
+  {
+    "id": 40,
+    "gen": "g2",
+    "lpsNumber": "#559",
+    "image": "https://2.bp.blogspot.com/-nTLre14zb6c/WWD8dYtRVAI/AAAAAAAA6Wg/NWwRZzy7jYs5O6ifqKScNtmqaGlzWlwBQCLcBGAs/s135/559-Frog-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 41,
+    "gen": "g2",
+    "lpsNumber": "#564",
+    "image": "https://3.bp.blogspot.com/-ElL79oiI_0c/WWD8eVZi0oI/AAAAAAAA6XA/VELvSn8Ppb0aSQFxv_OwZ-daNxxdieqqwCLcBGAs/s135/564-Monkey-LPS-1.jpg",
+    "officialName": "Nome desconhecido",
+    "personality": "Mãe de Austin e Maya (ameaçadora)",
+    "fav": false
+  },
+  {
+    "id": 42,
+    "gen": "g2",
+    "lpsNumber": "#577",
+    "image": "https://2.bp.blogspot.com/-rHU3h-oXH3M/WWD8f3J_o-I/AAAAAAAA6X4/VR4NI8KqReUnNoYUeAMzVUSSNO7qqr2lwCLcBGAs/s135/577-Great-Dane-Littlest-Singles-1.jpg",
+    "officialName": "Joseph",
+    "personality": "Palhaço, sempre em confusão",
+    "fav": false
+  },
+  {
+    "id": 43,
+    "gen": "g2",
+    "lpsNumber": "#585",
+    "image": "https://4.bp.blogspot.com/-MunQdzY5T5Q/WWD8hSBC1QI/AAAAAAAA6Y4/rKKy00hc7VEhEcRYcv9Kp-r0cV9q534ygCLcBGAs/s135/585-Lamb-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 44,
+    "gen": "g2",
+    "lpsNumber": "#592",
+    "image": "https://1.bp.blogspot.com/-ECE8USMc82I/WWD8jAJXNTI/AAAAAAAA6Z8/VYdxYA7SGlgZeZAhiGq3GO53bo02MFq0gCLcBGAs/s135/592-Horse-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 45,
+    "gen": "g2",
+    "lpsNumber": "#606",
+    "image": "https://2.bp.blogspot.com/-oJy9QC91Tdc/WWEKzuwu02I/AAAAAAAA7Gc/8SzvbgII2S0AZo2Ta5E7-GepWNS-iQ-2QCLcBGAs/s135/606-Kitten-Singles-1.jpg",
+    "officialName": "Rosalie",
+    "personality": "Tímida mas carinhosa. Esconde o rosto quando fica envergonhada.",
+    "fav": false
+  },
+  {
+    "id": 46,
+    "gen": "g2",
+    "lpsNumber": "#653",
+    "image": "https://4.bp.blogspot.com/-8iB30j7g6VE/WWEK8rMPChI/AAAAAAAA7JU/aUokIIFC0gMM_ylHkbegb1pvMZjFu1xKwCLcBGAs/s135/652-Raccoon-LPS-1.jpg",
+    "officialName": "Dexter",
+    "personality": "Otaku fanboy de animes e mangás, principalmente de Jojo",
+    "fav": false
+  },
+  {
+    "id": 47,
+    "gen": "g2",
+    "lpsNumber": "#675",
+    "image": "https://1.bp.blogspot.com/-lf9yLH-kQMs/WWELBCzr2eI/AAAAAAAA7Ks/qpaZ_wjk9-E5SL-ntlTMyCFkyXMbhvPRgCLcBGAs/s135/675-Dachshund-LPS-1.jpg",
+    "officialName": "Megan",
+    "personality": "Cabeleireira",
+    "fav": false
+  },
+  {
+    "id": 48,
+    "gen": "g2",
+    "lpsNumber": "#684",
+    "image": "https://4.bp.blogspot.com/-7BgKsyolVjc/WWELCOeVniI/AAAAAAAA7LE/pR1HxgG2UB4O99p8Me5GJe9IPVFoPmSKACLcBGAs/s135/684-Horse-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 49,
+    "gen": "g2",
+    "lpsNumber": "#685",
+    "image": "https://3.bp.blogspot.com/-Chaj38qj35A/WWELCsnHMLI/AAAAAAAA7LI/YuKvEpkqvXAFNaoJBKi5tM7pQTfZzPNowCLcBGAs/s135/685-Rabbit-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 50,
+    "gen": "g2",
+    "lpsNumber": "#796",
+    "image": "https://1.bp.blogspot.com/-PC2Iv7fPb1M/WWELWTlAmGI/AAAAAAAA7SA/LBiUob6Yq1QVSnAxKiy7W98qFvYvR-2JACLcBGAs/s135/796-Snail-Littlest-Singles-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 51,
+    "gen": "g2",
+    "lpsNumber": "#852",
+    "image": "https://3.bp.blogspot.com/-jxBx8HO3q2U/WWELecakmYI/AAAAAAAA7Vk/XVXuZ5eL-f4KMPh3pWH4EPbyKH2eKqObACLcBGAs/s135/852-Cat-Shorthair-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 52,
+    "gen": "g2",
+    "lpsNumber": "#866",
+    "image": "https://1.bp.blogspot.com/--fpgd02iwPA/WWELhIIVhcI/AAAAAAAA7Wg/S83CfAn2ju4lSPir4SlrsfU75jmAuTprACLcBGAs/s135/866-Spider-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 53,
+    "gen": "g2",
+    "lpsNumber": "#870",
+    "image": "https://3.bp.blogspot.com/-2GzxKFtiyA0/WWELh-NEeiI/AAAAAAAA7W0/VB7LH2_W4j0BHtjc5XD-FaRBMvnnzMHQgCLcBGAs/s135/870-Kitten-LPS-1.jpg",
+    "officialName": "Elaine",
+    "personality": "Gyaru cheia de atitude",
+    "fav": false
+  },
+  {
+    "id": 54,
+    "gen": "g2",
+    "lpsNumber": "#879",
+    "image": "https://2.bp.blogspot.com/-9mZgUj3Vibw/WWELjXOKpgI/AAAAAAAA7XY/5tf8OSMvgwUJYczqCj5b_kNuogZ2g8vRQCLcBGAs/s135/879-Lamb-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 55,
+    "gen": "g2",
+    "lpsNumber": "#904",
+    "image": "https://static.wikia.nocookie.net/the-littlest-pet-shop-wikia/images/0/02/904-Panda-LPS-1.jpg/revision/latest?cb=20250620141113",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 56,
+    "gen": "g2",
+    "lpsNumber": "Sem número",
+    "image": "https://2.bp.blogspot.com/-kCoiAYIlDkw/WWxfu1VqI9I/AAAAAAAA-Vg/eNbXXZhZpU4AeWGAnTW5cKVZQflLgCfLQCLcBGAs/s135/No%2523-Spider-Mod-Series-Single-1.jpg",
+    "officialName": "Jureminha",
+    "personality": "Figurante",
+    "fav": true
+  },
+  {
+    "id": 57,
+    "gen": "g2",
+    "lpsNumber": "Sem número",
+    "image": "https://4.bp.blogspot.com/-6SB4zaVYb-I/WWxftL0-opI/AAAAAAAA-VA/NdzfxEdmGrwOOQXUDmhhAYXKcvJ06a3_ACLcBGAs/s135/No%2523-Iguana-Punkiest-Pets-1.jpg",
+    "officialName": "johnny Bravo",
+    "personality": "Ele é bravo e estressado, mas é um bom amigo e tem um coração de ouro",
+    "fav": true
+  },
+  {
+    "id": 58,
+    "gen": "g3",
+    "lpsNumber": "#1066",
+    "image": "https://www.ellimadelli.fi/cdn/shop/products/Littlest-Petshop-LPS-Lehma-_1066_700x700.jpg?v=1620712746",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 59,
+    "gen": "g3",
+    "lpsNumber": "#1078",
+    "image": "https://static.wikia.nocookie.net/the-littlest-pet-shop-wikia/images/6/6e/LPS_1078.jpg/revision/latest?cb=20250815033318",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 60,
+    "gen": "g3",
+    "lpsNumber": "#1099",
+    "image": "https://1.bp.blogspot.com/-yArGgSLGghc/WVCiL9TDymI/AAAAAAAA3fE/I8OM7H77g6IsGz52EkIhY_OrmFVZ2NBhgCLcBGAs/s135/1099-Monkey-LPS-1.jpg",
+    "officialName": "Alissa",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 61,
+    "gen": "g3",
+    "lpsNumber": "#1144",
+    "image": "https://4.bp.blogspot.com/--0crCXb6Afo/WVCiPYa6W9I/AAAAAAAA3f8/f9X5BP-cUSQQmwqW2UmMkwT1SRmd_NGxgCLcBGAs/s135/1114-Horse-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 62,
+    "gen": "g3",
+    "lpsNumber": "#1157",
+    "image": "https://1.bp.blogspot.com/-wyHWDKCenJw/WVNNUOhU9-I/AAAAAAAA5pE/JlPgTiV9YzIheByvUNMIz4Rih0YV8m0oQCLcBGAs/s135/1157-Chow-Chow-LPS-1.jpg",
+    "officialName": "Anne",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 63,
+    "gen": "g3",
+    "lpsNumber": "#1187",
+    "image": "https://2.bp.blogspot.com/-VENmbHahBOg/WVCieWrwPDI/AAAAAAAA3jo/ttPyvY4z52wgYxAlub8lnwBIOjEl6UbvwCLcBGAs/s135/1187-Pigeon-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 64,
+    "gen": "g3",
+    "lpsNumber": "#1218",
+    "image": "https://1.bp.blogspot.com/-ZpUVurulTng/WVNNw7jGc8I/AAAAAAAA5pQ/sBgr4ezbrGEuDBMmyx1txAaQg5Rf_K3YQCLcBGAs/s135/1218-Lamb-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 65,
+    "gen": "g3",
+    "lpsNumber": "#1314",
+    "image": "https://4.bp.blogspot.com/-9AfS0LmvsK4/WVCk73jO6pI/AAAAAAAA3pg/cStiR2elxc81EpkRKqZE7ATrGnMyjyiXACLcBGAs/s135/1314-Seahorse-LPS-1.jpg",
+    "officialName": "Daniela",
+    "personality": "Trans gênero",
+    "fav": false
+  },
+  {
+    "id": 66,
+    "gen": "g3",
+    "lpsNumber": "#1316",
+    "image": "https://static.wikia.nocookie.net/the-littlest-pet-shop-wikia/images/a/ac/1316-Goat-LPS-1.jpg/revision/latest?cb=20251101065758",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 67,
+    "gen": "g1",
+    "lpsNumber": "#373",
+    "image": "https://3.bp.blogspot.com/-YLn2GK1D1mc/WMZjGsQ7KSI/AAAAAAAAuxU/UNf-yXHZedkjmkdRASUMsV2clkklNj49ACLcB/s135/373-Monkey-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 68,
+    "gen": "g2",
+    "lpsNumber": "#735",
+    "image": "https://2.bp.blogspot.com/--c3u3I6IChc/WWELMofhZFI/AAAAAAAA7Ok/nZbevDo6fMkmEZgjg67P0fAifz4hfPKjgCLcBGAs/s135/735-Monkey-Singles-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 69,
+    "gen": "g2",
+    "lpsNumber": "#946",
+    "image": "https://1.bp.blogspot.com/-LmfpGXmPHfA/WWELsv7qjhI/AAAAAAAA7bE/m2yECfEvUoUH20W57q1PUnbpP_tJGDZZACLcBGAs/s135/946-Monkey-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 70,
+    "gen": "g3",
+    "lpsNumber": "#2335",
+    "image": "https://www.toysisters.com/wp-content/uploads/2017/05/2335.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 71,
+    "gen": "g3",
+    "lpsNumber": "#1029",
+    "image": "https://i.ebayimg.com/images/g/oIMAAOSwRQVj2nrW/s-l1200.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 72,
+    "gen": "g3",
+    "lpsNumber": "#1098",
+    "image": "https://1.bp.blogspot.com/-bmnkBBAplko/WVCiLQqDqCI/AAAAAAAA3fA/DO2FgHr7EB8DVufcmAZJWS-KqyyIbb-ZgCLcBGAs/s135/1098-Monkey-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 73,
+    "gen": "g3",
+    "lpsNumber": "#1145",
+    "image": "https://3.bp.blogspot.com/-XBIgDJOT7Yc/WVCiXW0VrUI/AAAAAAAA3h4/0CDrhkpVKOglmCFkNhwIPT6XrbsLcsXiwCLcBGAs/s135/1145-Monkey-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 74,
+    "gen": "g3",
+    "lpsNumber": "#1323",
+    "image": "https://1.bp.blogspot.com/-3lzprTNcudk/WVCk_otPybI/AAAAAAAA3qI/H7zpmZ4Q8jgZ0NCaOi0nAY3ZO5xJqWm7wCLcBGAs/s135/1323-Butterfly-LPS-1.jpg",
+    "officialName": "Gabriela",
+    "personality": "Irmã de Daniela, também trans",
+    "fav": false
+  },
+  {
+    "id": 75,
+    "gen": "g3",
+    "lpsNumber": "#1423",
+    "image": "https://1.bp.blogspot.com/-N28TijmxauY/WVNCXtQJvYI/AAAAAAAA4Us/hSoD_-wxevYXfo8urBbEJCbKsdnDkGwzACLcBGAs/s135/1427-Monkey-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 76,
+    "gen": "g3",
+    "lpsNumber": "#1456",
+    "image": "https://1.bp.blogspot.com/-tP_hdGwUr3g/WVNCgPlJphI/AAAAAAAA4WY/Dc69TWnU__cOg2ngp3GkEHiGCbl6RmhxwCLcBGAs/s135/1456-Seagull-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 77,
+    "gen": "g3",
+    "lpsNumber": "#1474",
+    "image": "https://static.wikia.nocookie.net/the-littlest-pet-shop-wikia/images/f/f3/LPS_1474.jpg/revision/latest?cb=20230525202054",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 78,
+    "gen": "g3",
+    "lpsNumber": "#1483",
+    "image": "https://2.bp.blogspot.com/-LsoOVvepf6w/WVNCq-0OZ5I/AAAAAAAA4YA/pRIWXLdIM00A31DRW4dOQHklpVs7DO-pgCLcBGAs/s135/1483-Monkey-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": true
+  },
+  {
+    "id": 79,
+    "gen": "g3",
+    "lpsNumber": "#1573",
+    "image": "https://1.bp.blogspot.com/-aKVe1ts2iMo/WVNDydCaILI/AAAAAAAA4dk/POt3heiQ3Rkt-Wq2pkfgijOQUM0tJ2LYwCLcBGAs/s135/1573-Ferret-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 80,
+    "gen": "g3",
+    "lpsNumber": "#1585",
+    "image": "https://www.toysisters.com/wp-content/uploads/2017/05/1585.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": true
+  },
+  {
+    "id": 81,
+    "gen": "g3",
+    "lpsNumber": "#1619",
+    "image": "https://www.ellimadelli.fi/cdn/shop/products/Littlest-Petshop-lps-Hamahakki-_1619_512x512.jpg?v=1620712887",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 82,
+    "gen": "g3",
+    "lpsNumber": "#1644",
+    "image": "https://3.bp.blogspot.com/-5ePRu0yRMGU/WVNEzHcJ0uI/AAAAAAAA4hg/zGrDnizeA5Mk6hxfZQVS5fXvQk4ZSF1NwCLcBGAs/s135/1644-Monkey-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 83,
+    "gen": "g3",
+    "lpsNumber": "#1670",
+    "image": "https://1.bp.blogspot.com/-SoVVYkovfTg/WVNE8Q-8tpI/AAAAAAAA4jM/525GUgtg1MwsYGteG5upyzui5d3spOrTACLcBGAs/s135/1670-Lamb-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 84,
+    "gen": "g3",
+    "lpsNumber": "#1671",
+    "image": "https://2.bp.blogspot.com/-smAh4hxbc70/WVNE8rQhZwI/AAAAAAAA4jI/kEmrQGX--2ABxUY8uIMWiyvHehT-NHQZgCLcBGAs/s135/1671-Monkey-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 85,
+    "gen": "g3",
+    "lpsNumber": "#1709",
+    "image": "https://www.toysisters.com/wp-content/uploads/2017/05/1709.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 86,
+    "gen": "g3",
+    "lpsNumber": "#1760",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDrdD3VgtV02reNTuzR1sxezeuVHlZcJVsfNGkhXsvWHYwWlXhN1dqrsU&s=10",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 87,
+    "gen": "g3",
+    "lpsNumber": "#1763",
+    "image": "https://www.toysisters.com/wp-content/uploads/2017/05/1763.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 88,
+    "gen": "g3",
+    "lpsNumber": "#1813",
+    "image": "https://4.bp.blogspot.com/-mW44kJ8b9aE/WVNHMFHCO3I/AAAAAAAA42o/N2vhJjWlXlAV_qFUJyGV7hqfJxiP6TDHACLcBGAs/s135/1813-Ladybug-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": true
+  },
+  {
+    "id": 89,
+    "gen": "g3",
+    "lpsNumber": "#1819",
+    "image": "https://static.wikia.nocookie.net/the-littlest-pet-shop-wikia/images/1/1b/LPS_1819.jpg/revision/latest?cb=20250720073705",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 90,
+    "gen": "g3",
+    "lpsNumber": "#1820",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIkZGEzxCL2h9a_ZhA8Vvwzkns6KEBhIDc5-8ei7P65A&s",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 91,
+    "gen": "g3",
+    "lpsNumber": "#1843",
+    "image": "https://1.bp.blogspot.com/-jBQwzBIzQbg/WVNHU44jBeI/AAAAAAAA44g/-fNGR8KqMMwbcOLvXwNg0C_48bHqMkAqQCLcBGAs/s135/1843-Monkey-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 92,
+    "gen": "g3",
+    "lpsNumber": "#1855",
+    "image": "https://3.bp.blogspot.com/-vdgAUYOugxI/WVNHX4OvR2I/AAAAAAAA45Q/QA1to0rhYM8CAcnSfxMPLXIaoUhu_PyGgCLcBGAs/s135/1855-Rabbit-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 93,
+    "gen": "g3",
+    "lpsNumber": "#1859",
+    "image": "https://3.bp.blogspot.com/-3eENOoPe4aI/WVNHZCO5BvI/AAAAAAAA45c/3JbRXKyEbiUmD7Fwz7VMoicN6WnYt43tACLcBGAs/s135/1859-Ladybug-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": true
+  },
+  {
+    "id": 94,
+    "gen": "g3",
+    "lpsNumber": "#1897",
+    "image": "https://3.bp.blogspot.com/-_pdKwHIo9ZE/WVNHpJhDHDI/AAAAAAAA49U/MLD8nkvRoZIjz1xcdk5lkq_9pWic956qQCLcBGAs/s135/1897-Greyhound-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 95,
+    "gen": "g3",
+    "lpsNumber": "#1985",
+    "image": "https://3.bp.blogspot.com/-B6dhCdglqno/WVNGy3aTgII/AAAAAAAA41M/4lQfHwVFWag3e2CC2xVkeBrxYAfj_cJQwCLcBGAs/s135/1985-Lamb-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 96,
+    "gen": "g3",
+    "lpsNumber": "#1988",
+    "image": "https://3.bp.blogspot.com/-3VtSBKaTnxE/WVNGz25XE9I/AAAAAAAA41g/r0kvklAj8rgSGLoJvYhZM4TcPlxYG92kgCLcBGAs/s135/1988-Ladybug-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": true
+  },
+  {
+    "id": 97,
+    "gen": "g3",
+    "lpsNumber": "#2007",
+    "image": "https://1.bp.blogspot.com/-WuX368NSMeY/WVNHdqUdWWI/AAAAAAAA47E/fA8gtdk_8C0_Pug4MiLW8CCQrpUIm-q2wCLcBGAs/s135/2007-Turtle-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 98,
+    "gen": "g3",
+    "lpsNumber": "#2075",
+    "image": "https://www.toysisters.com/wp-content/uploads/2017/05/2075.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 99,
+    "gen": "g3",
+    "lpsNumber": "#2086",
+    "image": "https://4.bp.blogspot.com/-pHuplY5Z12A/WVNH3hqzZSI/AAAAAAAA5Ao/Zd5ZeD1F5SkS8yb2iB52ypeEVs9hblkSgCLcBGAs/s135/2086-Rabbit-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": true
+  },
+  {
+    "id": 100,
+    "gen": "g3",
+    "lpsNumber": "#2098",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeaiQua3SVBMHHiohUYrk6MDoNElacRJiPz0GUTU2xnMm0I-wqwLHST0Jk&s=10",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 101,
+    "gen": "g3",
+    "lpsNumber": "#2101",
+    "image": "https://3.bp.blogspot.com/-hU9TCkfveHM/WVNIFACOiUI/AAAAAAAA5Bk/551qnQDVJ5Q5QJsk0g2YcXivyKfYSyQPQCLcBGAs/s135/2101-Lamb-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 102,
+    "gen": "g3",
+    "lpsNumber": "#2127",
+    "image": "https://2.bp.blogspot.com/-EY8cWnyFV_I/WVNILv6D2WI/AAAAAAAA5DI/PWYNHPQpbvQrOCjw325bI0_Ef80lZAwlQCLcBGAs/s135/2127-Spider-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 103,
+    "gen": "g3",
+    "lpsNumber": "#2138",
+    "image": "https://1.bp.blogspot.com/-tIqXuBQX4DE/WVNILx42IFI/AAAAAAAA5DM/RuKlcSSDjccRWl3ADBytGsbrT-1PmniNgCLcBGAs/s135/2128-Rabbit-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 104,
+    "gen": "g3",
+    "lpsNumber": "#2206",
+    "image": "https://3.bp.blogspot.com/-LqwJq5nCJxA/WVNIWf69kDI/AAAAAAAA5Fg/DKVhWY7mDwwZQRhHNVfxs9TkbrkQKFpjACLcBGAs/s135/2206-Rat-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 105,
+    "gen": "g3",
+    "lpsNumber": "#2219",
+    "image": "https://4.bp.blogspot.com/-SWPdeS3dMxw/WVNIghgsZVI/AAAAAAAA5H4/yNYvV_5C61Mo7BDLFEwRnzLfGH9vr-fcACLcBGAs/s135/2219-Porcupine-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": true
+  },
+  {
+    "id": 106,
+    "gen": "g3",
+    "lpsNumber": "#2243",
+    "image": "https://1.bp.blogspot.com/-T_UMw8zhRjk/WVNIoguOCQI/AAAAAAAA5Jo/rXOBHwlHbGMIQtsmFBjoob-h_w1gBgsRQCLcBGAs/s135/2243-Spider-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 107,
+    "gen": "g3",
+    "lpsNumber": "#2248",
+    "image": "https://4.bp.blogspot.com/-rAwY8ehXUcA/WVNIqIi35CI/AAAAAAAA5J4/EZSAxW44_SIRQe7KfY6x6P0QGtHfHNofACLcBGAs/s135/2248-Ladybug-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 108,
+    "gen": "g3",
+    "lpsNumber": "#2291",
+    "image": "https://static.wikia.nocookie.net/the-littlest-pet-shop-wikia/images/2/2d/LPS_2291.jpg/revision/latest?cb=20250711074808",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 109,
+    "gen": "g3",
+    "lpsNumber": "#2292",
+    "image": "https://i.ebayimg.com/images/g/2TIAAOSw3iRil5Lo/s-l1200.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 110,
+    "gen": "g3",
+    "lpsNumber": "#2302",
+    "image": "https://1.bp.blogspot.com/-c3FHVVBbQT0/WVNJyY9mzEI/AAAAAAAA5W4/fua9pwVsTDAQi8Feg4eojc5S14NS6ARowCLcBGAs/s135/2302-Horse-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": true
+  },
+  {
+    "id": 111,
+    "gen": "g3",
+    "lpsNumber": "#2308",
+    "image": "https://4.bp.blogspot.com/-470KaSQv6BU/WVNJ0rlkatI/AAAAAAAA5XY/pYBiND5PpwEL9o1gLFYzOmE_oy5nFHk_wCLcBGAs/s135/2308-Ladybug-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": true
+  },
+  {
+    "id": 112,
+    "gen": "g3",
+    "lpsNumber": "#2352",
+    "image": "https://3.bp.blogspot.com/--i39fn2TXIY/WVNKGE_ij1I/AAAAAAAA5bM/YBuLMQHYcAc1xbCf0qPghMdL8kOHq2miACLcBGAs/s135/2352-Snail-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": true
+  },
+  {
+    "id": 113,
+    "gen": "g3",
+    "lpsNumber": "#2423",
+    "image": "https://3.bp.blogspot.com/-yvcTkrJ93ls/WVNJjEs0cCI/AAAAAAAA5Tk/4AkZjns9QV0GsOM5-w32BGrW9UCP8YgagCLcBGAs/s135/2423-Porcupine-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": true
+  },
+  {
+    "id": 114,
+    "gen": "g3",
+    "lpsNumber": "#2431",
+    "image": "https://1.bp.blogspot.com/-GzH_jz_kpuw/WVNJldxeBUI/AAAAAAAA5UE/4d4KREvgHS06f3nhFBJF9GSnZIsaoeomACLcBGAs/s135/2431-Horse-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 115,
+    "gen": "g3",
+    "lpsNumber": "#2469",
+    "image": "https://2.bp.blogspot.com/-j0ed8k-huY4/WVNJvlHCcyI/AAAAAAAA5Wk/UCM-pO3bMYY8mPe1F7Kf7msF39mt5uUdACLcBGAs/s135/2469-Monkey-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 116,
+    "gen": "g3",
+    "lpsNumber": "#2505",
+    "image": "https://1.bp.blogspot.com/-gHuZaTooLfk/WVNKWFbBGII/AAAAAAAA5do/rbE9gJnKu7Q5mWrf4AYosyrXrT3J0CjKQCLcBGAs/s135/2505-Cow-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 117,
+    "gen": "g3",
+    "lpsNumber": "#2526",
+    "image": "https://www.toysisters.com/wp-content/uploads/2017/06/2526.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": true
+  },
+  {
+    "id": 118,
+    "gen": "g3",
+    "lpsNumber": "#2530",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJtEPHJ-k3lxUE6iWNEPBlFPpYT4m8dDPmq5aj8DEIkA&s=10",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 119,
+    "gen": "g3",
+    "lpsNumber": "#2532",
+    "image": "https://www.toysisters.com/wp-content/uploads/2017/06/2532.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": true
+  },
+  {
+    "id": 120,
+    "gen": "g3",
+    "lpsNumber": "#2533",
+    "image": "https://i.etsystatic.com/11075088/r/il/f10426/5150688638/il_300x300.5150688638_8ybd.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 121,
+    "gen": "g3",
+    "lpsNumber": "#2579",
+    "image": "https://2.bp.blogspot.com/-_oxBch_gycY/WVNKoTDiIqI/AAAAAAAA5hQ/xdMtG2BXmo0iVb-JOUAGldD2-hQbfIirgCLcBGAs/s135/2579-Camel-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 122,
+    "gen": "g3",
+    "lpsNumber": "#2670",
+    "image": "https://4.bp.blogspot.com/-7jXpfeX-Heo/WVNK9qirMbI/AAAAAAAA5l4/n2G0Rgho4_8AaaCIF6bO4TTDsxmeZ-WHwCLcBGAs/s135/2670-Monkey-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 123,
+    "gen": "g4",
+    "lpsNumber": "#2536",
+    "image": "https://4.bp.blogspot.com/-ZjqH8epdMjM/WSvJKI0vj5I/AAAAAAAA1wY/BCDBjb_K45Qb8i2lM1LXdrV8Rng-1l1dQCLcB/s135/2752-Frog-Singles-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": true
+  },
+  {
+    "id": 124,
+    "gen": "g4",
+    "lpsNumber": "#3581",
+    "image": "https://3.bp.blogspot.com/-GeifZi-nVhw/WSvM_-M8IlI/AAAAAAAA2Us/qNJ2bI1vYhgxDCC1NAc7CEryV8c-DCfJgCLcB/s135/3581-Bear-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 125,
+    "gen": "g4",
+    "lpsNumber": "#3583",
+    "image": "https://2.bp.blogspot.com/-ZgrBK4wYlP4/WSvNA5uET2I/AAAAAAAA2U0/US1QOFhVnlssao-2ix_N-K1Ukp1uwSkLgCLcB/s135/3583-Deer-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": true
+  },
+  {
+    "id": 126,
+    "gen": "g4",
+    "lpsNumber": "#3587",
+    "image": "https://2.bp.blogspot.com/-cKIwiDEvE0Y/WSvNCiox1fI/AAAAAAAA2VE/oAG0ptRwSJgPlP__Gt42gXcEMfLOt4m0gCLcB/s135/3587-Bulldog-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 127,
+    "gen": "g4",
+    "lpsNumber": "#3595",
+    "image": "https://4.bp.blogspot.com/-B1KfmyYUK8s/WSvNFiXA9CI/AAAAAAAA2Vk/xxZwvnXqkT4m3e-6zkFOEI1taIVFC_uBgCLcB/s135/3595-Pig-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 128,
+    "gen": "g5",
+    "lpsNumber": "#3747",
+    "image": "https://4.bp.blogspot.com/-LKBZJ16JSNE/WQ7s26EETAI/AAAAAAAAzXA/OSoQqEyzaA4I9tBkilGBRVvRO-Fu5k1LACLcB/s135/3747-Buttery-Greenfield-Cow-Singles-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 129,
+    "gen": "g5",
+    "lpsNumber": "#3761",
+    "image": "https://1.bp.blogspot.com/-Q7QYoG9XB84/WQ7s4wp1FhI/AAAAAAAAzX8/Z1yTjAEjr7A1XEL0dtIiV7Sr034N1lA-gCLcB/s135/3761-Gunther-Moody-Persian-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 130,
+    "gen": "g5",
+    "lpsNumber": "#3805",
+    "image": "https://2.bp.blogspot.com/-i57SJrnEako/WQ7s-ScgxLI/AAAAAAAAzac/PgHXw_m8hUcezpTOh2XKv7m1wV2fGKJOwCLcB/s135/3805-Gracie-Plainville-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 131,
+    "gen": "g5",
+    "lpsNumber": "#3807",
+    "image": "https://1.bp.blogspot.com/-3-O_Do1ve88/WQ7s-6yLFVI/AAAAAAAAzao/h2_pVE2PO7U8ugz1zDw21KzcyCQ7c4ZHQCLcB/s135/3807-Dozer-Dryden-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 132,
+    "gen": "g5",
+    "lpsNumber": "#3887",
+    "image": "https://4.bp.blogspot.com/-VPNKs2qUiGQ/WQ7tKrwnBGI/AAAAAAAAzfc/vBkxhFSRPQAa7ePlqYzbl5kwJvLseSDQwCLcB/s135/3887-Irina-Snoutsky-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 133,
+    "gen": "g5",
+    "lpsNumber": "#3890",
+    "image": "https://4.bp.blogspot.com/-mZC9qmNiKQs/WQ7tLMb-hII/AAAAAAAAzfo/JKHsBPi3gYENxl1txLeBFOOeyk1KrNtaQCLcB/s135/3890-Bijou-Byson-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 134,
+    "gen": "g5",
+    "lpsNumber": "#3892",
+    "image": "https://2.bp.blogspot.com/-hHp5QbNvaxE/WQ7tLXCxHrI/AAAAAAAAzfw/4fEItNAMmuMV2N-va6_WGDYSlQFSRjp6ACLcB/s135/3892-Hipolito-Garcia-Hippo-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 135,
+    "gen": "g5",
+    "lpsNumber": "#3955",
+    "image": "https://4.bp.blogspot.com/-fwxeMzkJy8M/WQ7tWMfBauI/AAAAAAAAzjs/zfmz91pCWq0Nh5oyyX960Pr-1T0rVuNjgCLcB/s135/3955-Dotsy-Davidson-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 136,
+    "gen": "g5",
+    "lpsNumber": "#3956",
+    "image": "https://3.bp.blogspot.com/-ykuplDzarZw/WQ7tWMZ8TZI/AAAAAAAAzjw/G7Urlb9M4RUrq6gWGUQElDcLHQF4JLbdgCLcB/s135/3956-Yolanda-Yawnson-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 137,
+    "gen": "g5",
+    "lpsNumber": "#4084",
+    "image": "https://3.bp.blogspot.com/-OlnNVEdNExg/WQ7tnzYuDDI/AAAAAAAAzrw/yInyHt2zgZMYbMeq1R3HzMawbFh2hFWnACLcB/s135/4084-Clara-Cowper-Cow-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 138,
+    "gen": "g5",
+    "lpsNumber": "#4143",
+    "image": "https://3.bp.blogspot.com/-xnXQfo5y9NE/WQ7tuCRJIqI/AAAAAAAAzuw/Lh6Vom1eP1M0CiJo-gt1aaUmgbbuHANagCLcB/s135/4143-Huette-Holmby-Hippo-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 139,
+    "gen": "g5.5",
+    "lpsNumber": "#65",
+    "image": "https://3.bp.blogspot.com/-FUMC6KpSFA0/WLMYVjUo_DI/AAAAAAAAtRo/YHgcmTnBfpc9P3zJRV3tF30fG34ETomkACLcB/s135/65-Fold-Cat-Singles-1.jpg",
+    "officialName": "Isabela",
+    "personality": "Sem personalidade definida",
+    "fav": true
+  },
+  {
+    "id": 140,
+    "gen": "g5.5",
+    "lpsNumber": "#93",
+    "image": "https://3.bp.blogspot.com/-eA90gj-ymQI/WLMYYaZYSPI/AAAAAAAAtTU/VqoGra8PVYw5xP-TvakrmznZ1rr2v0ARwCLcB/s135/93-Mena-Mastiff-Tibetan-Mastiff-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 141,
+    "gen": "g5.5",
+    "lpsNumber": "#101",
+    "image": "https://3.bp.blogspot.com/-OcmJxX2Qqbo/WO3Q5py8_NI/AAAAAAAAwgE/fLUT3AePIPkEc-42CX65sNue4iU4oenkwCLcB/s135/101-Cottontop-Curlicue-Lamb-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 142,
+    "gen": "g5.5",
+    "lpsNumber": "#107",
+    "image": "https://2.bp.blogspot.com/-ZlDKHQQWrH4/WLMYN62Ol-I/AAAAAAAAtNQ/RzsuSb3rq14cxz4oCK6TtHjtsNkemXUzACLcB/s135/107-Guinea-Whiskers-Guinea-Pig-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 143,
+    "gen": "g5.5",
+    "lpsNumber": "#128",
+    "image": "https://2.bp.blogspot.com/-rbKxeUn8b54/WO3Q-0_PjxI/AAAAAAAAwgU/ibnGPW3IVJwfeD6OUcwob_F8FbWTntzAwCLcB/s135/128-Pugson-Fuzzypaws-Pug-Singles-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 144,
+    "gen": "g6",
+    "lpsNumber": "#1-119",
+    "image": "https://2.bp.blogspot.com/-oZzT_luqbck/WWJp0JdHWCI/AAAAAAAA7oc/GlyBkmqIeb4RE0ChpzLlS08HhLEnOzSpgCLcBGAs/s135/119-S1-Blossom-Corgo-Corgi-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 145,
+    "gen": "g6",
+    "lpsNumber": "#1-126",
+    "image": "https://1.bp.blogspot.com/-_KT2zfnsTVg/WWJp10MUfSI/AAAAAAAA7o8/kad4_IgKIgI1d_JZRS5RppSnIbkGYBZ1wCLcBGAs/s135/126-S1-Rick-Chickencluck-Chicken-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 146,
+    "gen": "g6",
+    "lpsNumber": "#1-153",
+    "image": "https://1.bp.blogspot.com/-zqbDj39nulo/WfIvkf5tutI/AAAAAAABCmY/DaXyVtN2SL0iwsj6dcMEqpr2_ZE8yVOFwCLcBGAs/s135/153-S1-Ada-Kangarooney-Kangaroo-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 147,
+    "gen": "g6",
+    "lpsNumber": "#2-61",
+    "image": "https://1.bp.blogspot.com/-keRe_5lhb3k/Wnqjs-xdyHI/AAAAAAABGsw/gtaF1ONBPacB7lNXklG3q_cAIjTNI5UawCLcBGAs/s135/61-S2-Wally-Walro-Walrus-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 148,
+    "gen": "g6",
+    "lpsNumber": "#2-93",
+    "image": "https://1.bp.blogspot.com/-yGI73KwkIHI/WfMoKafsUCI/AAAAAAABCsE/4IU4lKhaEmUm_SIlHRaD0qAsZlZoWNPUQCLcBGAs/s135/93-S2-Austin-Goldenpup-Retriever-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 149,
+    "gen": "g6",
+    "lpsNumber": "#3-74",
+    "image": "https://2.bp.blogspot.com/-8y95zadNzhw/W0Gxqm8XGGI/AAAAAAABM6A/l4cjHnvufJkWCaFblkz5JYDpqhBmJQ1vQCLcBGAs/s135/74-S3-Sushiki-Catson-Cat-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 150,
+    "gen": "g6",
+    "lpsNumber": "#3-112",
+    "image": "https://2.bp.blogspot.com/-vtKKK7EgvT8/W9LMrd2FOrI/AAAAAAABUV0/tGAQ7a8pw_YRNtJNJuYeJcCMrpyU04TbgCLcBGAs/s135/112-S3-Banana-Monksley-Monkey-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 151,
+    "gen": "g6",
+    "lpsNumber": "#3-115",
+    "image": "https://1.bp.blogspot.com/-y1BBIAdvcNQ/WzdrvlrwNAI/AAAAAAABMqI/D1aH1Lolu206DwmVIQst-EwYumRe1yVHQCLcBGAs/s135/115-S3-Shreya-Scrapper-Deer-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 152,
+    "gen": "g6",
+    "lpsNumber": "#3-182",
+    "image": "https://1.bp.blogspot.com/-yuX5m5Mu6qU/W9Ao4iqGjiI/AAAAAAABUMQ/KkPT3Uu4m0MRhfNUEvDQFVYSrGUXpZgOQCLcBGAs/s135/182-S3-Spaniel-Hungry-Pets-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 153,
+    "gen": "g6",
+    "lpsNumber": "#3-191",
+    "image": "https://3.bp.blogspot.com/-jpI23qrWg_0/W9Ao5tefWUI/AAAAAAABUMo/-bikbz7m1rw5woTmSCraR8L-TUSz6KvxACLcBGAs/s135/191-S3-Goat-Hungry-Pets-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 154,
+    "gen": "g6",
+    "lpsNumber": "#4-114",
+    "image": "https://3.bp.blogspot.com/-hv9KiKj4AK8/XVArvL7OKnI/AAAAAAABZx8/cJ_yD6O6xfoxW2IrR4h6mOCMm3FgCnL3gCLcBGAs/s135/144-S4-Owl-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 155,
+    "gen": "g6",
+    "lpsNumber": "#4-147",
+    "image": "https://3.bp.blogspot.com/-UQi93eF6Sdo/XVArwls7OlI/AAAAAAABZyI/umnEj6MIpLgJok-Alo29wO7WdcSL7k9WgCLcBGAs/s135/147-S4-Great-Dane-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+
+  {
+    "id": 157,
+    "gen": "g6",
+    "lpsNumber": "#4-157",
+    "image": "https://1.bp.blogspot.com/-A1Z7PcD3PZ8/XC89A7x4NaI/AAAAAAABWTc/paorx4WvQzgWCtlsVbvwij7gEIEYAUwRgCLcBGAs/s135/157-S4-Angora-Rabbit-LPS-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 156,
+    "gen": "g7",
+    "lpsNumber": "#3",
+    "image": "https://static.wikia.nocookie.net/the-littlest-pet-shop-wikia/images/7/7a/LPS_G7_003.jpeg/revision/latest/scale-to-width-down/180?cb=20241127063822",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 158,
+    "gen": "g7",
+    "lpsNumber": "#7",
+    "image": "https://u-mercari-images.mercdn.net/photos/m63449371080_1.jpg?width=2560&quality=75&_=1757824054",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 159,
+    "gen": "g7",
+    "lpsNumber": "#28",
+    "image": "https://1.bp.blogspot.com/-dLcISR9-n54/ZXBdRqh9IpI/AAAAAAACNN4/43S1WTnOMtg6Anye5HpEir6wvHkznrgQQCNcBGAsYHQ/s135/G7-28-Llama-Pet-Pairs-Littlest-Pet-Shop-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 160,
+    "gen": "g7",
+    "lpsNumber": "#41",
+    "image": "https://1.bp.blogspot.com/-1UYTW9nNAck/ZXBdV2CdfJI/AAAAAAACNOY/yzljd3yy9n0BKCxJCYiZaEjzuoQNMqcBQCNcBGAsYHQ/s135/G7-35-Seagull-Tube-Littlest-Pet-Shop-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 161,
+    "gen": "g7",
+    "lpsNumber": "#59",
+    "image": "https://www.ellimadelli.fi/cdn/shop/files/Littlest_Pet_Shop_G7_Vuohi_59_539x539.jpg?v=1749116906",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 162,
+    "gen": "g7",
+    "lpsNumber": "#81",
+    "image": "https://1.bp.blogspot.com/-LGXsH8vbIMI/ZoMeUdph5nI/AAAAAAACY1Y/vWYZZyNuj8gKxRKMMWjq85HV8ZHQVb9TgCNcBGAsYHQ/s135/G7-81-Scottie-Wave-2-Pet-Surprise-Littlest-Pet-Shop-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 163,
+    "gen": "g7",
+    "lpsNumber": "#84",
+    "image": "https://www.toysisters.com/wp-content/uploads/2024/08/84.jpg",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 164,
+    "gen": "g7",
+    "lpsNumber": "#112",
+    "image": "https://1.bp.blogspot.com/-D5_nSKUf9Oo/ZoMeQGdzfwI/AAAAAAACY0Q/m8CGTSEZDAkwPSZ2CfMfdsmOgFqnIYcIQCNcBGAsYHQ/s135/G7-112-Horse-Collector-Set-Littlest-Pet-Shop-1.jpg",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+  {
+    "id": 165,
+    "gen": "g7",
+    "lpsNumber": "#131",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFqKUpA-KbZmPFNGvFvaqYyrL3XFtbwtPFbw&s",
+    "officialName": "Sem nome",
+    "personality": "Sem personalidade definida",
+    "fav": false
+  },
+    {
+      "id": 166,
+      "gen": "g7",
+      "lpsNumber": "#139",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4NJx1rPfSVCsR8yBkGBQrBgp4GLN6OuGItlt6L7r4PTX-zLJ3lvEkfkv6k8c44kfG16uAYyqdnfjeZkkscjFrh72ML74trnVgZdqgRGf15SP1VuNe9_IFlxnEz8e8TGfxCLJ9TjVAp6H0ujhB4SZJUXLyZepFNClKSm6UXfzjEBRNuSZi3WBpuWEntmRG/s135/G7-139-Sloth-Littlest-Pet-Shop-1.jpg",
+      "officialName": "Sem nome",
+      "personality": "Sem personalidade definida",
+      "fav": false
+    },
+    {
+      "id": 167,
+      "gen": "g7",
+      "lpsNumber": "#143",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdSCMs2e3Vdc3ZoQEdvdew1LyjjWrJ6Y2VBhxBXOe6wAQTp8_n9KF4M9ITHUc6-dKbBrYniFkDjuoI5xsY1VkdngrDUauwbLRh6u_c03KfX2gIRt7Sjky4XS-TsO28PZfPdNyq_jkS_Mi1_ppwo-wLjTbdg-nPuCe91oGs6AH0lxnBJXay0TPkSbMdktnX/s135/G7-143-Capybara-Littlest-Pet-Shop-1.jpg",
+      "officialName": "Sem nome",
+      "personality": "Sem personalidade definida",
+      "fav": false
+    },
+    {
+      "id": 168,
+      "gen": "g7",
+      "lpsNumber": "#148",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwFaX0XC2LvOZRWQ2e6M12zjGuTXgaEL-YSHUUj_fxvTgUtk7-rqQMu-lJuPbCgJnJoOCk32mM5RLCM2TrORd9cUK01mzQTenfpw_SuMdW97yCnoEnW9VVo6mDbLQeURjAFaBWyoLG-B1BlVXG_G3bK9lLDThzPQ2MwNup0MC4cbx1jW2ItvFJoJOn6Azi/s135/G7-148-Wolf-Littlest-Pet-Shop-1.jpg",
+      "officialName": "Sem nome",
+      "personality": "Sem personalidade definida",
+      "fav": false
+    },
+    {
+      "id": 169,
+      "gen": "g7",
+      "lpsNumber": "#150",
+      "image": "https://i.ebayimg.com/images/g/7REAAeSw7VVo3CBA/s-l1200.jpg",
+      "officialName": "Sem nome",
+      "personality": "Sem personalidade definida",
+      "fav": true
+    },
+    {
+      "id": 170,
+      "gen": "g7",
+      "lpsNumber": "#151",
+      "image": "https://www.toysisters.com/wp-content/uploads/2024/12/151-1.jpg",
+      "officialName": "Sem nome",
+      "personality": "Sem personalidade definida",
+      "fav": true
+    },
+      {
+        "id": 171,
+        "gen": "g7",
+        "lpsNumber": "241",
+        "image": "https://www.toysisters.com/wp-content/uploads/2025/07/241.jpg",
+        "officialName": "Sem nome",
+        "personality": "Sem personalidade definida",
+        "fav": false
+      },
+      {
+        "id": 172,
+        "gen": "g7",
+        "lpsNumber": "#253",
+        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKtAeMa6pIRkgtEES5eAEp7OEHQEZKRhNcjq5TBGMIepryW5Ihiq7R1fZGh5iUiTaJN9ca5Mc79VpmMnSBr3JPnSxo6HnbTwmiLNTldxwkAqPVGOrchGPURjBIN68gYbWebl7JBgtGNbkQPpCYyPtZpdj5mreyT0HG2QXnbaX_4kJFnm10gSyqtZlgJBBT/s800/G7-253-Horse-Littlest-Pet-Shop-1.jpg",
+        "officialName": "Sem nome",
+        "personality": "Sem personalidade definida",
+        "fav": false
+      },
+      {
+        "id": 173,
+        "gen": "g7",
+        "lpsNumber": "#271",
+        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJ_Vq1yRj_87OOFL2DSML3WgX8IHiWp1HFpiKje1ABymBzwk6eMXpW7hg0OxtuZYOJgWo7CppVOO15Cc6cuBFh1GOMUptX1_nblzAn-g0G6cCVgrg0lNHjyQ52lGXmpLtZxtMXsABf-6r0H2WOXMh3TYwQxKfigT7s_6tI72z5ciKZ3DyGbIt5V6pwB2Ek/s135/G7-271-Quokka-Littlest-Pet-Shop-1.jpg",
+        "officialName": "Sem nome",
+        "personality": "Sem personalidade definida",
+        "fav": true
+      },
+      {
+        "id": 174,
+        "gen": "g7",
+        "lpsNumber": "#308",
+        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh14PWuHraZGdJt3pHlug_o0uhBOl3k1hryjr3KFoODdpBqNYG4cJFcvbmT_2wvFFtasWAZOTk3EoVeOy2T2qlzplGPruQ25bEUq-bY3pYPECrbXxBDpYq0VuedaImN27okJgq9O2kP8aNk_kbWpT7hpfIW7QwoPDRW_kyZaOppKg2mMgFL-ZRse8R_MGt1/s135/G7-308-Horse-Foodie-Treats-Littlest-Pet-Shop-1.jpg",
+        "officialName": "Sem nome",
+        "personality": "Sem personalidade definida",
+        "fav": false
+      },
+      {
+        "id": 175,
+        "gen": "g7",
+        "lpsNumber": "#321",
+        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPyA-TNFDNxa4GBrtPaN_oXh1Q1OUkLcfmbh7QFLZ2pygNBmPilYqQZw6PruuW7LzzNvgZWAdFC8DZB6l-iRGUgUJGHXK5oHPqSLzMFvOpDF80s4c7Jr-gCuDwwY8gBVwbdSgEVyfd9iBTAABJqJSEB5RRr_ftb6mt8mAdJpJ-LKCf2T0Qx7rJVkvmw_Yf/s135/G7-321-Zebra-Littlest-Pet-Shop-1.jpg",
+        "officialName": "Sem nome",
+        "personality": "Sem personalidade definida",
+        "fav": false
+      },
+      {
+        "id": 176,
+        "gen": "g7",
+        "lpsNumber": "#375",
+        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEho7M5wnfxBPACnS42TGVADq0K4i8YDSw_GgQHBzmOGwhTVQg6alewhyphenhyphenE0R3sr3fat8Wf7TLXJkr_4sC73wu2OTgsR5ijFKXD2av4N6-JI8cqKuFkqU_wSBwCxt1sBjjXAPxdnhXZ7mZ3_iS2sqELHkne6eUKztyAi_LUOAhLEuRUIq6Gc0GtSdTH0ytuX5/s135/G7-375-Cat-Himalayan-Sweet-N-Sour-Littlest-Pet-Shop-1.jpg",
+        "officialName": "Sem nome",
+        "personality": "Sem personalidade definida",
+        "fav": false
+      },
+        {
+          "id": 177,
+          "gen": "g7",
+          "lpsNumber": "#413",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3He06zQ4mE7bOSCYNiGNGRAG1kKLkoZXEJ2RcgMedPwru_kKHalhU48H51GIGPDexVyXQ4WjMnLhjLN1TLhxnzjU0Sw7sVvO8UsYHYKeLmjSxpBrj73FOy0Nt0upKVfcL25HSFgA8ntQ_R42XNubbGVNN8zQeAXFF-uYElhrssco7q0TJIpiKz_wXBGa2/s135/G7-413-Bee-Littlest-Pet-Shop-1.jpg",
+          "officialName": "Sem nome",
+          "personality": "Sem personalidade definida",
+          "fav": false
+        },
+        {
+          "id": 178,
+          "gen": "g7",
+          "lpsNumber": "#418",
+          "image": "https://www.toysisters.com/wp-content/uploads/2026/02/418.jpg",
+          "officialName": "Sem nome",
+          "personality": "Sem personalidade definida",
+          "fav": false
+        },
+        {
+          "id": 179,
+          "gen": "g7",
+          "lpsNumber": "#438",
+          "image":"https://www.toysisters.com/wp-content/uploads/2026/02/438-1.jpg",
+          "officialName": "Sem nome",
+          "personality": "Sem personalidade definida",
+          "fav": false
+        },
+        {
+          "id": 180,
+          "gen": "g7",
+          "lpsNumber": "#451",
+          "image": "https://i.ebayimg.com/images/g/6yMAAeSwhLRp5lVG/s-l400.jpg",
+          "officialName": "Sem nome",
+          "personality": "Sem personalidade definida",
+          "fav": false
+        },
+        {
+          "id": 181,
+          "gen": "g7",
+          "lpsNumber": "#455",
+          "image": "https://u-mercari-images.mercdn.net/photos/m36102505862_1.jpg?1769538838",
+          "officialName": "Sem nome",
+          "personality": "Sem personalidade definida",
+          "fav": false
+        },
+          {
+            "id": 182,
+            "gen": "g7",
+            "lpsNumber": "#457",
+            "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEih0Hvw8LnB8RD2z1QEOtsgoLcwksJoXv88ZhEGorLmApFLTtzISl0a0_Pjj2hKFBIrvOBdDF2xtq0F39rOR7kc24GMGTuwfVJD6cw4TKvCJolHabWNYIg2FSV0BTPhJ3Q0BnlfY6sA5QvhMm3PfQVnkboDBqKogfCtTJdVFCYqOMDn20BMKF7ULKrnIUaX/s800/G7-457-Labrador-Retriever-Pet-Surprise-Littlest-Pet-Shop-1.jpg",
+            "officialName": "Sem nome",
+            "personality": "Sem personalidade definida",
+            "fav": false
+          },
+          {
+            "id": 183,
+            "gen": "g7",
+            "lpsNumber": "#460",
+            "image": "https://u-mercari-images.mercdn.net/photos/m41306262793_3.jpg?width=2560&quality=75&_=1777993343",
+            "officialName": "Sem nome",
+            "personality": "Sem personalidade definida",
+            "fav": false
+          },
+          {
+            "id": 184,
+            "gen": "g7",
+            "lpsNumber": "#461",
+            "image": "https://www.toysisters.com/wp-content/uploads/2026/02/461-01.jpg",
+            "officialName": "Sem nome",
+            "personality": "Sem personalidade definida",
+            "fav": false
+          },
+          {
+            "id": 185,
+            "gen": "g7",
+            "lpsNumber": "#463",
+            "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjU1TbhD3nS1DWPUqsbi4twuZOgUkhB3ngLzzvGLaNZmh5KoZrxvq8Q_DKf81BzAnED10mBcj-NhfqrqnpvNNNZhCOZEZNrNE_2Su5J_yrjK15x-ldDFEHXaaqY6cfxuJBogwLgMSfb8MwckbjYsBOeul9QFZsjubWpEa38Ayytz02sJIPe8NpukRNrOu2/s135/G7-463-Lamb-Pet-Surprise-Littlest-Pet-Shop-1.jpg",
+            "officialName": "Sem nome",
+            "personality": "Sem personalidade definida",
+            "fav": false
+          },
+          {
+            "id": 186,
+            "gen": "g7",
+            "lpsNumber": "#464",
+            "image":"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCXIbn3SmFZe2LEHXK0GlgSiK1rYxb0g9uSXTZhVseIoAEj2uVW0rVlKAQ6IiBH3czzyhUXhPKF_ut0hKa1kq3brXm-q1Knxtzqr8t_FhoHGxz5Q5fcvadv_mKzRFLz6LzW6IStjQfNsBhyphenhyphenVHWGZLnUz4eX65lSfzqUSzkpmomeGHXeFA7hXzGwpO5BNXC/s135/G7-464-Ladybug-Pet-Surprise-Littlest-Pet-Shop-1.jpg",
+            "officialName": "Sem nome",
+            "personality": "Sem personalidade definida",
+            "fav": false
+          },
+          {
+            "id": 187,
+            "gen": "g7",
+            "lpsNumber": "#466",
+            "image": "https://u-mercari-images.mercdn.net/photos/m30105877362_2.jpg?width=2560&quality=75&_=1771193210",
+            "officialName": "Sem nome",
+            "personality": "Sem personalidade definida",
+            "fav": false
+          },
+          {
+            "id": 188,
+            "gen": "g7",
+            "lpsNumber": "#475",
+            "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjX8wWLjdXE7bON9ZOVRQIr1aXgYcIIzVHcn-6LB-JTiohYxuqqGe46Y0XkE6LSWDb7Gi1Hp-YgBNDejRNCi1-7FYKceOK4jVCeKsImEpNGvBLrZ61ISx6kRS6sn8XdyZkt3TtRH-8Dx6iIaoTKw8Pla24oddUg-QNAIGiVMiZntBzee1urDISqqViP0_oS/s135/G7-475-Moth-Littlest-Pet-Shop-1.jpg",
+            "officialName": "Sem nome",
+            "personality": "Sem personalidade definida",
+            "fav": false
+          },
+          {
+            "id": 189,
+            "gen": "g7",
+            "lpsNumber": "#479",
+            "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5aBZh4BzHgjMVoRtfkfoSzKEqGapD7UcmelE91Rdk0WxlTVBfjzz-bv7mbeXCEbUcBj8sF24j8njKU7AGzZnOS1Qr8hAy610GwYSp3WBrknV9TVctiNHk7tKeD2SaO1eR92b4A-Skee96DxoOj3UesuYLjTacBbeZ7PbQIy3ulrjMX3q0ZX0UpTR8wzrt/s135/G7-S6-479-Raccoon-LPS-1.jpg",
+            "officialName": "Sem nome",
+            "personality": "Sem personalidade definida",
+            "fav": false
+          },
+          {
+            "id": 190,
+            "gen": "g7",
+            "lpsNumber": "#481",
+            "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjC2N3Pbx-HP6nyTFZFN6PnAwJG0Mn8GqmJBXxUa4mso_TpDBCkjcnyFbdmAA2PmMoMTr5bJwraFQyttKAzm1AAdYJnjGlfmXA4sFj4RYoAeUvqPvdkKp1Aag22iQM_2u5WSMJ2VsykHsi2kqxizoPjdQlELZx2-zDvfmAd_ja_Ary2fIXoAUd8oW77eUh8/s135/G7-S6-481-Moose-LPS-1.jpg",
+            "officialName": "Sem nome",
+            "personality": "Sem personalidade definida",
+            "fav": false
+          },
+          {
+            "id": 191,
+            "gen": "g7",
+            "lpsNumber": "#525",
+            "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7_fMP3WoPei5l9_YvsRfFGtIXOyN8cq1-Qd21CFlJOOBwxUCF_M-upGE70IRz1dj0szm-eJSnHU1P0dF4n9_IHgLNuu6xsKqnSiy2PQzNgsZQCfg8uUdEOiwe6SyS9gFhdC4Cl-TNYkS0TpBFR1_2kFJmD-_dDUU4IlazHYX0cohPmaWQbxA4_lxbqEBj/s135/G7-S6-525-Polar-Bear-LPS-1.jpg",
+            "officialName": "Sem nome",
+            "personality": "Doce e amavel",
+            "fav": false
+          },
+          {
+            "id": 192,
+            "gen": "g7",
+            "lpsNumber": "#574",
+            "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEisyK3RxnVuuY7HD_HJVM5rgUuNvuybAOKuYMNklO7li4KvFkI73kXYYeQbnAZ4Do3jhRdWUHHZgDUr0XDFdLuxzyhAGom9Sa-epQOa8IAWg0hbA-3eIvTS2XqKl4SGlVz78C5521nOTeK0XVQV7EcrKgxVj6vD4eqJU5RuAfiEvgOq5L6pESZo9gzRPDny/s135/G7-S6-574-Sloth-LPS-1.jpg",
+            "officialName": "Sem nome",
+            "personality": "Sem personalidade definida",
+            "fav": false
+          },
+          {
+            "id": 193,
+            "gen": "g7",
+            "lpsNumber": "#579",
+            "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiB_GeDWhux7AM7oQcWqRuUiQup_ycXYRAoSdsGA2gFNfL5O-hFWzZBcj1_T_d3DyDP191SgOhNGNyBJIKAdiVSAuj-qK9daqlZSuMGjxcBvpxw8mvJVCOl61XlmjXG1jA3zFZ9PxTkSFJkJM36iwm4fBFgLV7npOnY7yO_Our2FA9Sr-3YR8nAmK-qXAkO/s135/G7-S6-579-Ferret-LPS-1.jpg",
+            "officialName": "Sem nome",
+            "personality": "Sem personalidade definida",
+            "fav": false
+          },
+          {
+            "id": 194,
+            "gen": "g7",
+            "lpsNumber": "#590",
+            "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj2FliACRGu82N2_z7UOYrrc5HWgLYuzRyM_HGshGS-Y6b4VaX5VFtC0A636Ie683z524e2y9djxtUbRggf7MfGucVhP-HWGxX8JXCnOP9J4voPAlmf75LJFWdEverZO9Q5uIS1xfUSgtYAvCe7xawhe7UbBOJ8S419zMDQPAr4X8ew5T12-scrn0-BZVBw/s135/G7-S6-590-Bat-LPS-1.jpg",
+            "officialName": "Sem nome",
+            "personality": "Sem personalidade definida",
+            "fav": false
+          },
+          {
+            "id": 195,
+            "gen": "g7",
+            "lpsNumber": "#611",
+            "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjyb4gHbgj3jJvx-EnU-z0bO61zdXDmZcOB7qnRCubKuAdEmdwivAHP-OLUjCSCuSqOoXpWSxk-o8F4J9nsmdpln8QyJ9kReCFjBDzl757_ikrmkyMVD-0ZVejpki9Q4BNQHb4TZ93oCIM5Pt_bC5LC7eGxnP7oAdeJRZrvv3s23ThiRxeX2kQhenSTGltu/s135/G7-S6-611-Retriever-LPS-1.jpg",
+            "personality": "Sem personalidade definida",
+            "fav": false
+          },
+          {
+            "id": 196,
+            "gen": "g7",
+            "lpsNumber": "#LN8",
+            "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhOaXw5jwIT54f7iF16VPHJnaQEPgpnI-ENHK8J5FiSUyOAX8YXeWyrm8N9BKgG6fkWnN1ZOz7_e-qOIYLVAiuR8iNdP8YUQgaiDrfgIzQcIOnwEA96JiEEbQE0GeHWJX_zXQ7UTPOo8KhIhDxG1V5QWFSLX-VrWTLPNeieQTGBbCkZVE91pRu0R5e7iXyr/s135/G7-S6-LN-8-Kitten-Cat-LPS-1.jpg",
+            "personality": "Sem personalidade definida",
+            "fav": false
+          }
+
+]

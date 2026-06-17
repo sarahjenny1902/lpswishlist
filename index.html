@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#1a1226">
+<title>Minha Wish List de LPS ✨</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Nunito:wght@300;400;500;600&family=Caveat:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Floating deco -->
+<div class="deco-float deco-1" aria-hidden="true">˚˖𓍢ִ໋❀</div>
+<div class="deco-float deco-2" aria-hidden="true">⊹₊˚</div>
+<div class="deco-float deco-3" aria-hidden="true">✧˚.</div>
+
+<!-- ===== STICKY NAV ===== -->
+<nav class="site-nav" role="navigation" aria-label="Navegação principal">
+  <div class="nav-inner">
+    <span class="nav-logo">ℳ𝑦 ℒPS ℒ𖹭𝑣𝑒</span>
+
+    <!-- Mobile hamburger -->
+    <button class="nav-hamburger" id="navHamburger" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="navLinks" role="list">
+      <li><a href="#pets-tab"       class="nav-link nav-tab-link active-tab" data-tab="pets">Pets</a></li>
+      <li><a href="#acessorios-tab" class="nav-link nav-tab-link"            data-tab="acessorios">Acessórios</a></li>
+      <li class="nav-sep" aria-hidden="true">·</li>
+      <li><a href="#g1"    class="nav-link nav-gen-link">G1</a></li>
+      <li><a href="#g2"    class="nav-link nav-gen-link">G2</a></li>
+      <li><a href="#g3"    class="nav-link nav-gen-link">G3</a></li>
+      <li><a href="#g4"    class="nav-link nav-gen-link">G4</a></li>
+      <li><a href="#g5"    class="nav-link nav-gen-link">G5</a></li>
+      <li><a href="#g55"   class="nav-link nav-gen-link">G5.5</a></li>
+      <li><a href="#g6"    class="nav-link nav-gen-link">G6</a></li>
+      <li><a href="#g7"    class="nav-link nav-gen-link">G7</a></li>
+      <li><a href="#outras" class="nav-link nav-gen-link">+</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button class="nav-icon-btn" onclick="toggleProgressPanel()" aria-label="Ver progresso" title="Progresso">🩰</button>
+      <button class="nav-icon-btn theme-toggle" id="themeToggle" aria-label="Alternar tema" title="Tema claro/escuro">☽</button>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== PROGRESS PANEL ===== -->
+<div class="progress-panel" id="progressPanel" role="dialog" aria-label="Progresso da wish list">
+  <button class="progress-close" onclick="toggleProgressPanel()" aria-label="Fechar">×</button>
+  <p class="progress-title">minha coleção dos sonhos</p>
+  <div class="progress-stat">
+    <span class="progress-num" id="totalCount">0</span>
+    <span class="progress-label">pets na wish list</span>
+  </div>
+  <div class="progress-bar-wrap">
+    <div class="progress-bar-track">
+      <div class="progress-bar-fill" id="progressFill"></div>
+    </div>
+    <span class="progress-bar-label" id="progressLabel">0% explorados</span>
+  </div>
+  <p class="progress-note">✧ cada rostinho é um sonho esperando por mim ✧</p>
+</div>
+
+<!-- ===== HERO ===== -->
+<header class="hero">
+  <div class="hero-tape hero-tape-left" aria-hidden="true"></div>
+  <div class="hero-tape hero-tape-right" aria-hidden="true"></div>
+  <p class="hero-eyebrow">˚˖𓍢ִ໋❀ feito pela Sarah Jennyfer ❀ִ໋𓍢˖˚</p>
+  <h1 class="hero-title">Wish List<br><span class="hero-subtitle">dos meus Littlest Pet Shop</span></h1>
+  <p class="hero-note">Essa é a lista dos pets que ainda estou procurando. Se você tiver algum desses a venda, ou vir alguém vendendo, por favor, me contate no privado. ♡</p>
+  <div class="hero-divider" aria-hidden="true">
+    <span class="divider-line"></span>
+    <span class="divider-sym">꒷꒦ ᧔ෆ᧓ ꒷꒦</span>
+    <span class="divider-line"></span>
+  </div>
+  <div class="hero-stats">
+    <div class="hero-stat"><span class="stat-num" id="heroTotal">0</span><span class="stat-lbl">Total de Pets</span></div>
+    <div class="hero-stat-sep" aria-hidden="true">⋆</div>
+    <div class="hero-stat"><span class="stat-num" id="heroFavs">0</span><span class="stat-lbl">favoritos</span></div>
+  </div>
+</header>
+
+<!-- ===== MAIN TABS ===== -->
+<main>
+
+<!-- ── PETS TAB ── -->
+<div class="tab-pane active" id="pets-tab">
+
+  <!-- G1 -->
+  <section class="gen-section" id="g1" data-gen="g1">
+    <div class="section-header">
+      <div class="section-tape" aria-hidden="true"></div>
+      <span class="section-gen-tag">G1</span>
+      <h2 class="section-title">Primeira Geração</h2>
+      <span class="section-count" id="count-g1">0 pets</span>
+    </div>
+    <div class="card-grid" id="grid-g1"></div>
+    <div class="section-interlude">
+      <span class="interlude-arrow" aria-hidden="true">↓</span>
+    </div>
+  </section>
+
+  <!-- G2 -->
+  <section class="gen-section" id="g2" data-gen="g2">
+    <div class="section-header">
+      <div class="section-tape" aria-hidden="true"></div>
+      <span class="section-gen-tag">G2</span>
+      <h2 class="section-title">Segunda Geração</h2>
+      <span class="section-count" id="count-g2">0 pets</span>
+    </div>
+    <div class="card-grid" id="grid-g2"></div>
+    <div class="section-interlude">
+      <span class="interlude-arrow" aria-hidden="true">↓</span>
+    </div>
+  </section>
+
+  <!-- G3 -->
+  <section class="gen-section" id="g3" data-gen="g3">
+    <div class="section-header">
+      <div class="section-tape" aria-hidden="true"></div>
+      <span class="section-gen-tag">G3</span>
+      <h2 class="section-title">Terceira Geração</h2>
+      <span class="section-count" id="count-g3">0 pets</span>
+    </div>
+    <div class="card-grid" id="grid-g3"></div>
+    <div class="section-interlude">
+      <span class="interlude-arrow" aria-hidden="true">↓</span>
+      <p>Qual deles você tem? ✧</p>
+    </div>
+  </section>
+
+  <!-- G4 -->
+  <section class="gen-section" id="g4" data-gen="g4">
+    <div class="section-header">
+      <div class="section-tape" aria-hidden="true"></div>
+      <span class="section-gen-tag">G4</span>
+      <h2 class="section-title">Quarta Geração</h2>
+      <span class="section-count" id="count-g4">0 pets</span>
+    </div>
+    <div class="card-grid" id="grid-g4"></div>
+    <div class="section-interlude">
+      <span class="interlude-arrow" aria-hidden="true">↓</span>
+      <p>Você está quase vendo todos os meus sonhos ♡</p>
+    </div>
+  </section>
+
+  <!-- G5 -->
+  <section class="gen-section" id="g5" data-gen="g5">
+    <div class="section-header">
+      <div class="section-tape" aria-hidden="true"></div>
+      <span class="section-gen-tag">G5</span>
+      <h2 class="section-title">Quinta Geração</h2>
+      <span class="section-count" id="count-g5">0 pets</span>
+    </div>
+    <div class="card-grid" id="grid-g5"></div>
+    <div class="section-interlude">
+      <span class="interlude-arrow" aria-hidden="true">↓</span>
+      <p>Continue ♡</p>
+    </div>
+  </section>
+
+  <!-- G5.5 — id sem ponto para funcionar como âncora e seletor CSS -->
+  <section class="gen-section" id="g55" data-gen="g5.5">
+    <div class="section-header">
+      <div class="section-tape" aria-hidden="true"></div>
+      <span class="section-gen-tag">G5.5</span>
+      <h2 class="section-title">5.5 Geração</h2>
+      <span class="section-count" id="count-g5.5">0 pets</span>
+    </div>
+    <div class="card-grid" id="grid-g5.5"></div>
+    <div class="section-interlude">
+      <span class="interlude-arrow" aria-hidden="true">↓</span>
+      <p>Você está quase lá ♡</p>
+    </div>
+  </section>
+
+  <!-- G6 -->
+  <section class="gen-section" id="g6" data-gen="g6">
+    <div class="section-header">
+      <div class="section-tape" aria-hidden="true"></div>
+      <span class="section-gen-tag">G6</span>
+      <h2 class="section-title">Sexta Geração</h2>
+      <span class="section-count" id="count-g6">0 pets</span>
+    </div>
+    <div class="card-grid" id="grid-g6"></div>
+    <div class="section-interlude">
+      <span class="interlude-arrow" aria-hidden="true">↓</span>
+      <p>Você está quase vendo todos os meus sonhos ♡</p>
+    </div>
+  </section>
+
+  <!-- G7 -->
+  <section class="gen-section" id="g7" data-gen="g7">
+    <div class="section-header">
+      <div class="section-tape" aria-hidden="true"></div>
+      <span class="section-gen-tag">G7</span>
+      <h2 class="section-title">Sétima Geração</h2>
+      <span class="section-count" id="count-g7">0 pets</span>
+    </div>
+    <div class="card-grid" id="grid-g7"></div>
+    <div class="section-interlude">
+      <span class="interlude-arrow" aria-hidden="true">↓</span>
+      <p>Você está quase vendo todos os meus sonhos ♡</p>
+    </div>
+  </section>
+
+  <!-- Outras -->
+  <section class="gen-section" id="outras" data-gen="outras">
+    <div class="section-header">
+      <div class="section-tape" aria-hidden="true"></div>
+      <span class="section-gen-tag">+</span>
+      <h2 class="section-title">Outras Gerações</h2>
+      <p class="section-desc">Especiais, raros, ou eu só não sei qual a geração kkkk</p>
+      <span class="section-count" id="count-outras">0 pets</span>
+    </div>
+    <div class="card-grid" id="grid-outras"></div>
+  </section>
+
+  <div class="empty-state" id="emptyState">
+    <p class="empty-icon">𑣲⋆</p>
+    <p class="empty-title">A wish list ainda está sendo montada...</p>
+    <p class="empty-note">Os pets aparecerão aqui conforme forem adicionados no <code>pets.json</code>. ♡</p>
+  </div>
+
+</div><!-- /pets-tab -->
+
+<!-- ── ACESSÓRIOS TAB ── -->
+<div class="tab-pane" id="acessorios-tab">
+  <section class="gen-section acess-section visible" id="acessorios-sec">
+    <div class="section-header">
+      <div class="section-tape" aria-hidden="true"></div>
+      <span class="section-gen-tag">✦</span>
+      <h2 class="section-title">Acessórios</h2>
+      <p class="section-desc">Roupinhas, móveis, itens de playset e tudo mais que faz parte do universo LPS dos sonhos. ♡</p>
+      <span class="section-count" id="count-acessorios">0 itens</span>
+    </div>
+    <div class="acess-filters" id="acessFilters" role="group" aria-label="Filtrar por categoria"></div>
+
+    <!-- Caixas grandes para imagens com vários itens -->
+    <div class="acess-big-grid" id="grid-acessorios-big"></div>
+
+    <!-- Cards individuais normais -->
+    <div class="card-grid" id="grid-acessorios"></div>
+
+    <div class="empty-state" id="emptyAcessorios">
+      <p class="empty-icon">✦</p>
+      <p class="empty-title">Nenhum acessório ainda...</p>
+      <p class="empty-note">Adicione itens em <code>acessorios.json</code>. ♡</p>
+    </div>
+  </section>
+</div><!-- /acessorios-tab -->
+
+<!-- FOOTER -->
+<div class="final-note">
+  <div class="final-divider" aria-hidden="true">
+    <span class="divider-line"></span>
+    <span class="divider-sym">⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹</span>
+    <span class="divider-line"></span>
+  </div>
+  <p class="final-quote">"Obrigada por explorar os meus sonhos de coleção."</p>
+  <p class="final-sub">Esta wish list cresce aos poucos, com carinho e paciência. ✧</p>
+  <p class="final-sig">— Sarinha ♡</p>
+</div>
+
+</main>
+
+<!-- ===== DETAIL MODAL ===== -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModal()" role="dialog" aria-modal="true" aria-label="Detalhes" hidden>
+  <div class="modal-card" onclick="event.stopPropagation()">
+    <button class="modal-close" onclick="closeModal()" aria-label="Fechar">×</button>
+    <div class="modal-img-wrap">
+      <img class="modal-img" id="modalImg" src="" alt="" loading="lazy">
+      <div class="modal-tape" aria-hidden="true"></div>
+    </div>
+    <div class="modal-info">
+      <div class="modal-header-row">
+        <span class="modal-num" id="modalNum"></span>
+        <span class="modal-fav" id="modalFav"></span>
+      </div>
+      <h3 class="modal-name" id="modalName"></h3>
+      <p class="modal-nickname" id="modalNickname"></p>
+      <p class="modal-tag" id="modalTag"></p>
+      <p class="modal-personality" id="modalPersonality"></p>
+      <p class="modal-story" id="modalStory"></p>
+      <p class="modal-obs" id="modalObs"></p>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

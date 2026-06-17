@@ -1,0 +1,172 @@
+[
+  {
+    "id": 1,
+    "name": "Cenoura c/ laço",
+    "image": "https://static.wikia.nocookie.net/the-littlest-pet-shop-wikia/images/5/5e/Carrot-w-bow.jpg/revision/latest/scale-to-width-down/110?cb=20230801143251",
+    "description": "",
+    "category": "Outros",
+    "fav": false
+  },
+  {
+    "id": 2,
+    "name": "Banana",
+    "image": "https://static.wikia.nocookie.net/the-littlest-pet-shop-wikia/images/c/c7/Banana.jpg/revision/latest/scale-to-width-down/110?cb=20240913023302",
+    "category": "Outros",
+    "fav": false
+  },
+  {
+    "id": 3,
+    "name": "Melancia",
+    "image": "https://static.wikia.nocookie.net/the-littlest-pet-shop-wikia/images/d/d5/Watermelon-1.jpg/revision/latest/scale-to-width-down/110?cb=20240913235453",
+    "category": "Outros",
+    "fav": false
+  },
+  {
+    "id":4,
+    "name":"Queijo c/ cereja",
+    "image":"https://static.wikia.nocookie.net/the-littlest-pet-shop-wikia/images/7/78/Cheese-w-apple.jpg/revision/latest/scale-to-width-down/110?cb=20240406171855",
+    "category":"Outros",
+    "fav":false
+  },
+  {"id":5,
+    "name":"Dispenser de petisco",
+    "image":"https://static.wikia.nocookie.net/the-littlest-pet-shop-wikia/images/d/d2/Treat-dispenser-lg.jpg/revision/latest/scale-to-width-down/110?cb=20231203160037",
+    "category":"Moveis",
+    "fav":true
+  },
+  {"id":6,
+    "name":"Tiara com laço",
+    "image":"https://static.wikia.nocookie.net/the-littlest-pet-shop-wikia/images/8/8a/Headband-bow-blue.jpg/revision/latest/scale-to-width-down/110?cb=20241129221849",
+    "category":"Roupas",
+    "fav":true
+  },
+  {"id":7,
+    "name":"Lacinho",
+    "image":"https://static.wikia.nocookie.net/the-littlest-pet-shop-wikia/images/a/a7/Headband_V2.jpg/revision/latest/scale-to-width-down/110?cb=20250106171528",
+    "category":"Roupas",
+    "fav":true
+  },
+  {"id":8,
+    "name":"Chifre d unicornio",
+    "image":"https://static.wikia.nocookie.net/the-littlest-pet-shop-wikia/images/b/b1/Uicorn.jpg/revision/latest/scale-to-width-down/155?cb=20251203215454",
+    "category":"Roupas",
+    "fav":false
+  },
+  {"id":9,
+    "name":"Coleira c/ pingente",
+    "image":"https://static.wikia.nocookie.net/the-littlest-pet-shop-wikia/images/2/2a/Collartag_blue.jpg/revision/latest/scale-to-width-down/110?cb=20231022175819",
+    "category":"Roupas",
+    "fav":false
+  },
+  {"id":10,
+    "name":"Coleira comum",
+    "image":"https://static.wikia.nocookie.net/the-littlest-pet-shop-wikia/images/b/b6/Collar.jpg/revision/latest/scale-to-width-down/110?cb=20241218115842",
+    "category":"Roupas",
+    "fav":false
+  },
+{
+  "id": 11,
+  "name": "Colar c/ jóia",
+  "image": "https://static.wikia.nocookie.net/the-littlest-pet-shop-wikia/images/a/a3/Imagemsssdfcghjn.jpg/revision/latest/scale-to-width-down/110?cb=20241218125723",
+  "category": "Roupas",
+  "fav": false
+},
+
+{
+  "id": 12,
+  "name": "Coleira c/ spike",
+  "image": "https://static.wikia.nocookie.net/the-littlest-pet-shop-wikia/images/4/4a/Collar2.jpg/revision/latest/scale-to-width-down/110?cb=20250121141629",
+  "category": "Roupas",
+  "fav": false
+},
+
+{
+  "id": 13,
+  "name": "Tiara v1",
+  "image": "https://static.wikia.nocookie.net/the-littlest-pet-shop-wikia/images/a/ad/Tiara-pink.jpg/revision/latest/scale-to-width-down/110?cb=20230801141802",
+  "category": "Roupas",
+  "fav": true
+},
+
+{
+  "id": 14,
+  "name": "Tiara v2",
+  "image": "https://static.wikia.nocookie.net/the-littlest-pet-shop-wikia/images/5/55/Tiara-v2.jpg/revision/latest/scale-to-width-down/110?cb=20241129222306",
+  "category": "Roupas",
+  "fav": false
+},
+
+{
+  "id": 15,
+  "name": "Cachecol",
+  "image": "https://static.wikia.nocookie.net/the-littlest-pet-shop-wikia/images/f/f7/Scarf-pink.jpg/revision/latest/scale-to-width-down/110?cb=20250211225238",
+  "category": "Roupas",
+  "fav": false
+},
+{
+  "id": 16,
+  "name": "Qualquer um da img",
+  "image": "https://i.ebayimg.com/images/g/insAAeSwhLBqIqNn/s-l300.jpg",
+  "category": "Outros",
+  "fav": false,
+  "big": true
+},
+
+{
+  "id": 17,
+  "name": "Qualquer um da img",
+  "image": "https://i.ebayimg.com/00/s/MTMwMFgxMzAw/z/yP8AAeSwB3FqDnKp/$_57.JPG",
+  "category": "Outros",
+  "fav": false,
+  "big":true
+},
+
+{
+  "id": 18,
+  "name": "Qualquer um da img",
+  "image": "https://minilpsshop.com/cdn/shop/files/SJ037_1.jpg?v=1766137573",
+  "category": "Outros",
+  "fav": false,
+  "big":true
+},
+
+{
+  "id": 19,
+  "name": "Jaqueta Rosa",
+  "image": "https://i.pinimg.com/1200x/0d/6b/e3/0d6be3f6b7af2024c4f9eaa9024c6ffd.jpg",
+  "category": "Roupas",
+  "fav": false
+},
+
+{
+  "id": 20,
+  "name": "Jaqueta jeans",
+  "image": "https://i.pinimg.com/736x/c2/31/11/c231113fb1d81d3ce6a05cd3089b905d.jpg",
+  "category": "Roupas",
+  "fav": false
+},
+
+{
+  "id": 21,
+  "name": "APENAS JAQUETA",
+  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzOmCV95eS2LJvp4n3m7Kv3XhUKmavyA5iasGbwC1_UJfsVz6IJUsfxHkvtWD7tCZywOtH9-66PXPNnYh0GhSdPIkLUlzMXnWTtTkIXyEEB7QKTgJkej-zO2pp-komPDxhPdQEiq1ZlSyMBvTkoB70dwS2zNYPx3K37GM540FLbjwbD9PhiEjdxTK0NOWr/s800/G7-451-Ferret-Pet-Surprise-Littlest-Pet-Shop-1.jpg",
+  "category": "Roupas",
+  "fav": false
+},
+
+{
+  "id": 22,
+  "name": "APENAS COLEIRA",
+  "image": "https://i.pinimg.com/736x/ce/e1/05/cee1053f20433542a10a8631ea37699a.jpg",
+  "category": "Roupas",
+  "fav": false
+},
+
+{
+  "id": 23,
+  "name": "APENAS COLEIRA",
+  "image": "https://i.pinimg.com/736x/87/ed/f7/87edf79f3173ab3956da417fb34e0d1d.jpg",
+  "category": "Roupas",
+  "fav": false
+}
+]
